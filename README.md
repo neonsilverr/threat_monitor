@@ -1,7 +1,7 @@
 # threat_monitor
 Простой инструмент на Python, который получает информацию об угрозах
 
-Структура проекта: 
+```Структура проекта: 
 threat_monitor/
 ├── threat_monitor.py        # основной скрипт
 ├── logs/
@@ -10,3 +10,4 @@ threat_monitor/
 │   ├── threat_report.json   # отчёт (создаётся скриптом)
 │   └── threat_chart.png     # график (создаётся скриптом)
 └── README.md                # описание работы
+```
