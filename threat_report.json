@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-19T16:05:30.187844Z",
+  "summary": {
+    "total_events": 8,
+    "suspicious_ips_count": 3,
+    "critical_events_count": 3,
+    "actions_taken": 6
+  },
+  "suspicious_ips": [
+    {
+      "src_ip": "192.168.1.15",
+      "event_count": 3
+    },
+    {
+      "src_ip": "10.0.0.25",
+      "event_count": 3
+    },
+    {
+      "src_ip": "172.16.5.10",
+      "event_count": 2
+    }
+  ],
+  "critical_events": [
+    {
+      "timestamp": "2026-12-08T10:00:05.456+0000",
+      "event_type": "alert",
+      "src_ip": "10.0.0.25",
+      "dest_ip": "185.220.101.34",
+      "proto": "TCP",
+      "dest_port": 80,
+      "alert.signature": "ET TROJAN Known Malware C2",
+      "alert.severity": 1,
+      "country": "N/A",
+      "isp": "N/A"
+    },
+    {
+      "timestamp": "2026-12-08T10:00:15.012+0000",
+      "event_type": "alert",
+      "src_ip": "10.0.0.25",
+      "dest_ip": "185.220.101.34",
+      "proto": "TCP",
+      "dest_port": 443,
+      "alert.signature": "ET TROJAN Known Malware C2",
+      "alert.severity": 1,
+      "country": "N/A",
+      "isp": "N/A"
+    },
+    {
+      "timestamp": "2026-12-08T10:00:25.678+0000",
+      "event_type": "alert",
+      "src_ip": "10.0.0.25",
+      "dest_ip": "45.33.32.156",
+      "proto": "TCP",
+      "dest_port": 22,
+      "alert.signature": "ET SCAN SSH Brute Force",
+      "alert.severity": 1,
+      "country": "N/A",
+      "isp": "N/A"
+    }
+  ],
+  "actions": [
+    {
+      "action": "block_ip",
+      "ip": "192.168.1.15",
+      "reason": "Превышен порог событий (3 >= 2)",
+      "timestamp": "2026-12-19T16:05:30.186433Z"
+    },
+    {
+      "action": "block_ip",
+      "ip": "10.0.0.25",
+      "reason": "Превышен порог событий (3 >= 2)",
+      "timestamp": "2026-12-19T16:05:30.186655Z"
+    },
+    {
+      "action": "block_ip",
+      "ip": "172.16.5.10",
+      "reason": "Превышен порог событий (2 >= 2)",
+      "timestamp": "2026-12-19T16:05:30.186745Z"
+    },
+    {
+      "action": "send_alert",
+      "src_ip": "10.0.0.25",
+      "dest_ip": "185.220.101.34",
+      "signature": "ET TROJAN Known Malware C2",
+      "severity": 1,
+      "timestamp": "2026-12-08T10:00:05.456+0000",
+      "message": "КРИТИЧЕСКАЯ УГРОЗА: ET TROJAN Known Malware C2"
+    },
+    {
+      "action": "send_alert",
+      "src_ip": "10.0.0.25",
+      "dest_ip": "185.220.101.34",
+      "signature": "ET TROJAN Known Malware C2",
+      "severity": 1,
+      "timestamp": "2026-12-08T10:00:15.012+0000",
+      "message": "КРИТИЧЕСКАЯ УГРОЗА: ET TROJAN Known Malware C2"
+    },
+    {
+      "action": "send_alert",
+      "src_ip": "10.0.0.25",
+      "dest_ip": "45.33.32.156",
+      "signature": "ET SCAN SSH Brute Force",
+      "severity": 1,
+      "timestamp": "2026-12-08T10:00:25.678+0000",
+      "message": "КРИТИЧЕСКАЯ УГРОЗА: ET SCAN SSH Brute Force"
+    }
+  ]
+}
